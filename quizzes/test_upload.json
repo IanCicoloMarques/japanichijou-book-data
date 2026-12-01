@@ -1,0 +1,24 @@
+{
+  "Quizzes": [
+    {
+      "Id": "quiz_1",
+      "Title": "Test Quiz",
+      "Mode": "Normal",
+      "ResultsType": "Detailed",
+      "Questions": [
+        {
+          "Question": "Test1",
+          "Answers": [
+            "Correct",
+            "Wrong"
+          ],
+          "AllowMultiple": true,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        }
+      ]
+    }
+  ]
+}
