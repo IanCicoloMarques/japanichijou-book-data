@@ -1,0 +1,947 @@
+{
+  "Credits": "Starter quizzes",
+  "Quizzes": [
+    {
+      "Id": "greetings",
+      "Title": "Greetings (あいさつ)",
+      "Mode": "Normal",
+      "ResultsType": "Detailed",
+      "RevealPerQuestion": true,
+      "Questions": [
+        {
+          "Question": "おはようございます is said in the...",
+          "Answers": [
+            "morning",
+            "afternoon",
+            "night"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which one means \"Thank you\"?",
+          "Answers": [
+            "ありがとう",
+            "すみません",
+            "さようなら"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which one means \"Good night\"?",
+          "Answers": [
+            "こんにちは",
+            "おやすみなさい",
+            "こんばんは"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which one means \"Excuse me / Sorry\"?",
+          "Answers": [
+            "すみません",
+            "いただきます",
+            "ただいま"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which greetings can you say in the evening?",
+          "Answers": [
+            "こんばんは",
+            "おはよう",
+            "さようなら"
+          ],
+          "AllowMultiple": true,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 5,
+          "GradingMode": 2,
+          "DurationSeconds": 0
+        }
+      ]
+    },
+    {
+      "Id": "numbers_1_10",
+      "Title": "Numbers 1-10 (すうじ)",
+      "Mode": "Fast",
+      "ResultsType": "Simple",
+      "Questions": [
+        {
+          "Question": "一 is...",
+          "Answers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        },
+        {
+          "Question": "三 is...",
+          "Answers": [
+            "2",
+            "3",
+            "5"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        },
+        {
+          "Question": "五 is...",
+          "Answers": [
+            "4",
+            "5",
+            "6"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        },
+        {
+          "Question": "How do you say 7?",
+          "Answers": [
+            "なな / しち",
+            "はち",
+            "ろく"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        },
+        {
+          "Question": "十 is...",
+          "Answers": [
+            "9",
+            "10",
+            "8"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        }
+      ]
+    },
+    {
+      "Id": "colors",
+      "Title": "Colors (いろ)",
+      "Mode": "Normal",
+      "ResultsType": "Detailed",
+      "Questions": [
+        {
+          "Question": "あか is...",
+          "Answers": [
+            "red",
+            "blue",
+            "green"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "あお is...",
+          "Answers": [
+            "yellow",
+            "blue",
+            "white"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "しろ is...",
+          "Answers": [
+            "black",
+            "white",
+            "pink"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which one is \"yellow\"?",
+          "Answers": [
+            "きいろ",
+            "みどり",
+            "くろ"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "What is your favorite color? (write your own)",
+          "Answers": [
+            "あか",
+            "あお",
+            "みどり",
+            "Other: ___"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": 3,
+          "CorrectMask": 0,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        }
+      ]
+    },
+    {
+      "Id": "family",
+      "Title": "Family (かぞく)",
+      "Mode": "Normal",
+      "ResultsType": "Detailed",
+      "RevealPerQuestion": true,
+      "Questions": [
+        {
+          "Question": "おかあさん is...",
+          "Answers": [
+            "mother",
+            "father",
+            "sister"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "おとうさん is...",
+          "Answers": [
+            "brother",
+            "father",
+            "grandfather"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "おにいさん is...",
+          "Answers": [
+            "older brother",
+            "younger sister",
+            "uncle"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which one is \"younger sister\"?",
+          "Answers": [
+            "いもうと",
+            "おねえさん",
+            "おばあさん"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which words are about grandparents?",
+          "Answers": [
+            "おじいさん",
+            "おばあさん",
+            "おとうと"
+          ],
+          "AllowMultiple": true,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 3,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        }
+      ]
+    },
+    {
+      "Id": "food",
+      "Title": "Food (たべもの)",
+      "Mode": "Fast",
+      "ResultsType": "Simple",
+      "Questions": [
+        {
+          "Question": "みず is...",
+          "Answers": [
+            "water",
+            "rice",
+            "tea"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        },
+        {
+          "Question": "ごはん is...",
+          "Answers": [
+            "bread",
+            "rice / meal",
+            "fish"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        },
+        {
+          "Question": "さかな is...",
+          "Answers": [
+            "meat",
+            "fish",
+            "egg"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        },
+        {
+          "Question": "おちゃ is...",
+          "Answers": [
+            "tea",
+            "milk",
+            "juice"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        },
+        {
+          "Question": "たまご is...",
+          "Answers": [
+            "egg",
+            "apple",
+            "cake"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        }
+      ]
+    },
+    {
+      "Id": "days",
+      "Title": "Days of the week (ようび)",
+      "Mode": "Normal",
+      "ResultsType": "Detailed",
+      "Questions": [
+        {
+          "Question": "にちようび is...",
+          "Answers": [
+            "Sunday",
+            "Monday",
+            "Saturday"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "げつようび is...",
+          "Answers": [
+            "Monday",
+            "Tuesday",
+            "Friday"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "どようび is...",
+          "Answers": [
+            "Thursday",
+            "Saturday",
+            "Wednesday"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which one is \"Friday\"?",
+          "Answers": [
+            "きんようび",
+            "もくようび",
+            "すいようび"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which days are the weekend?",
+          "Answers": [
+            "にちようび",
+            "どようび",
+            "かようび"
+          ],
+          "AllowMultiple": true,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 3,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        }
+      ]
+    },
+    {
+      "Id": "hiragana_vowels",
+      "Title": "Hiragana: あいうえお",
+      "Mode": "Fast",
+      "ResultsType": "Simple",
+      "Questions": [
+        {
+          "Question": "あ sounds like...",
+          "Answers": [
+            "a",
+            "i",
+            "u"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 12
+        },
+        {
+          "Question": "い sounds like...",
+          "Answers": [
+            "e",
+            "i",
+            "o"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 12
+        },
+        {
+          "Question": "う sounds like...",
+          "Answers": [
+            "u",
+            "a",
+            "e"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 12
+        },
+        {
+          "Question": "え sounds like...",
+          "Answers": [
+            "e",
+            "o",
+            "i"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 12
+        },
+        {
+          "Question": "お sounds like...",
+          "Answers": [
+            "a",
+            "o",
+            "u"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 12
+        }
+      ]
+    },
+    {
+      "Id": "hiragana_read",
+      "Title": "Hiragana: read the word",
+      "Mode": "Normal",
+      "ResultsType": "Detailed",
+      "Questions": [
+        {
+          "Question": "さくら is read...",
+          "Answers": [
+            "sakura",
+            "sukura",
+            "sakora"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "ねこ is read...",
+          "Answers": [
+            "neko",
+            "nako",
+            "niko"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "やま is read...",
+          "Answers": [
+            "yama",
+            "yuma",
+            "yame"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "ひと is read...",
+          "Answers": [
+            "hita",
+            "hito",
+            "hato"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which one is \"mizu\"?",
+          "Answers": [
+            "みず",
+            "めず",
+            "むず"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        }
+      ]
+    },
+    {
+      "Id": "katakana_words",
+      "Title": "Katakana words (カタカナ)",
+      "Mode": "Normal",
+      "ResultsType": "Detailed",
+      "RevealPerQuestion": true,
+      "Questions": [
+        {
+          "Question": "コーヒー is...",
+          "Answers": [
+            "coffee",
+            "tea",
+            "cola"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "パン is...",
+          "Answers": [
+            "pan / bread",
+            "rice",
+            "pasta"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "テレビ is...",
+          "Answers": [
+            "radio",
+            "television",
+            "telephone"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which one is \"hotel\"?",
+          "Answers": [
+            "ホテル",
+            "ホーム",
+            "ボール"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which words are drinks?",
+          "Answers": [
+            "ジュース",
+            "ミルク",
+            "ケーキ"
+          ],
+          "AllowMultiple": true,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 3,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        }
+      ]
+    },
+    {
+      "Id": "particles",
+      "Title": "Particles は / を / に",
+      "Mode": "Normal",
+      "ResultsType": "Detailed",
+      "Questions": [
+        {
+          "Question": "わたし__がくせいです。 (topic)",
+          "Answers": [
+            "は",
+            "を",
+            "に"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "みず__のみます。 (object)",
+          "Answers": [
+            "は",
+            "を",
+            "で"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "がっこう__いきます。 (direction)",
+          "Answers": [
+            "に",
+            "を",
+            "が"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which particle marks the object of a verb?",
+          "Answers": [
+            "を",
+            "は",
+            "も"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "ねこ__すきです。 (like)",
+          "Answers": [
+            "が",
+            "を",
+            "に"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        }
+      ]
+    },
+    {
+      "Id": "restaurant",
+      "Title": "At the restaurant (レストラン)",
+      "Mode": "Normal",
+      "ResultsType": "Detailed",
+      "RevealPerQuestion": true,
+      "Questions": [
+        {
+          "Question": "A staff member says いらっしゃいませ. It means...",
+          "Answers": [
+            "Welcome!",
+            "Goodbye!",
+            "Thank you!"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "\"A table for two, please\" is...",
+          "Answers": [
+            "ふたりです",
+            "ひとりです",
+            "さんにんです"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "To ask for the menu you say...",
+          "Answers": [
+            "メニューをください",
+            "おかいけいをください",
+            "みずをください"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Before eating you say...",
+          "Answers": [
+            "いただきます",
+            "ごちそうさま",
+            "ただいま"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "After eating you say...",
+          "Answers": [
+            "ごちそうさまでした",
+            "いってきます",
+            "おやすみ"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        }
+      ]
+    },
+    {
+      "Id": "verbs_basic",
+      "Title": "Easy verbs (どうし)",
+      "Mode": "Fast",
+      "ResultsType": "Simple",
+      "Questions": [
+        {
+          "Question": "たべます is...",
+          "Answers": [
+            "eat",
+            "drink",
+            "go"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        },
+        {
+          "Question": "のみます is...",
+          "Answers": [
+            "drink",
+            "see",
+            "buy"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        },
+        {
+          "Question": "いきます is...",
+          "Answers": [
+            "come",
+            "go",
+            "sleep"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        },
+        {
+          "Question": "みます is...",
+          "Answers": [
+            "see / watch",
+            "listen",
+            "read"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        },
+        {
+          "Question": "ねます is...",
+          "Answers": [
+            "wake up",
+            "sleep",
+            "work"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 15
+        }
+      ]
+    },
+    {
+      "Id": "self_intro",
+      "Title": "Introduce yourself (じこしょうかい)",
+      "Mode": "Normal",
+      "ResultsType": "Detailed",
+      "Questions": [
+        {
+          "Question": "はじめまして means...",
+          "Answers": [
+            "Nice to meet you (first time)",
+            "See you later",
+            "Good morning"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "わたしのなまえは_です means...",
+          "Answers": [
+            "My name is _",
+            "I am _ years old",
+            "I like _"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "How do you say \"Nice to meet you\" at the end of an introduction?",
+          "Answers": [
+            "よろしくおねがいします",
+            "おやすみなさい",
+            "いただきます"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Where are you from? (write your own)",
+          "Answers": [
+            "アメリカ",
+            "ブラジル",
+            "にほん",
+            "Other: ___"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": 3,
+          "CorrectMask": 0,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        }
+      ]
+    }
+  ]
+}
