@@ -2,6 +2,521 @@
   "Credits": "Starter quizzes",
   "Quizzes": [
     {
+      "Id": "sounds_review",
+      "Title": "1. Sounds - Review",
+      "Mode": "Normal",
+      "ResultsType": "Simple",
+      "RevealPerQuestion": true,
+      "Questions": [
+        {
+          "Question": "Which word means \"fork\"?",
+          "Answers": [
+            "ホーク",
+            "フォーク",
+            "ファーク"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Select ALL correct spellings of \"violin\".",
+          "Answers": [
+            "ヴァイオリン",
+            "ファイオリン",
+            "バイオリン",
+            "パイオリン"
+          ],
+          "AllowMultiple": true,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 5,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "What does ディスク mean?",
+          "Answers": [
+            "Desk",
+            "Disc",
+            "Chess"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which word means \"café\"?",
+          "Answers": [
+            "カフェ",
+            "カヘ",
+            "カペ"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "What does シェフ mean?",
+          "Answers": [
+            "Chess",
+            "Shelf",
+            "Chef"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 4,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        }
+      ]
+    },
+    {
+      "Id": "rhythm_review",
+      "Title": "2. Rhythm - Review",
+      "Mode": "Normal",
+      "ResultsType": "Simple",
+      "RevealPerQuestion": true,
+      "Questions": [
+        {
+          "Question": "How many mora are in ハロウィン (Halloween)?",
+          "Answers": [
+            "3",
+            "4",
+            "5"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Which has fewer mora?",
+          "Answers": [
+            "ウェブ",
+            "ウエブ",
+            "Same number"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "Select ALL correct spellings of \"queen\".",
+          "Answers": [
+            "キーン",
+            "クイーン",
+            "クエーン",
+            "クィーン"
+          ],
+          "AllowMultiple": true,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 10,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "What sound does ウェ make?",
+          "Answers": [
+            "ue",
+            "we",
+            "wo"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        },
+        {
+          "Question": "What does クォーター mean?",
+          "Answers": [
+            "Quartet",
+            "Quarter",
+            "Question"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 0
+        }
+      ]
+    },
+    {
+      "Id": "sounds_challenge",
+      "Title": "3. Sounds - Challenge",
+      "Mode": "Normal",
+      "ResultsType": "Detailed",
+      "RevealPerQuestion": true,
+      "Questions": [
+        {
+          "Question": "What does ジェット mean?",
+          "Answers": [
+            "Chess",
+            "Jet",
+            "Jam"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        },
+        {
+          "Question": "How do you write \"sofa\"?",
+          "Answers": [
+            "ソハ",
+            "ソホァ",
+            "ソファ"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 4,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        },
+        {
+          "Question": "How do you write \"party\"?",
+          "Answers": [
+            "パーティー",
+            "パーチー",
+            "パーシー"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        },
+        {
+          "Question": "What does チェック mean?",
+          "Answers": [
+            "Chick",
+            "Check",
+            "Jack"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        },
+        {
+          "Question": "Which is another spelling of ヴォーカル (vocal)?",
+          "Answers": [
+            "ホーカル",
+            "ポーカル",
+            "ボーカル"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 4,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        },
+        {
+          "Question": "How do you write \"share\"?",
+          "Answers": [
+            "シェア",
+            "セア",
+            "シア"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        },
+        {
+          "Question": "What does ファン mean?",
+          "Answers": [
+            "Van",
+            "Fan",
+            "Pan"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        },
+        {
+          "Question": "Select ALL correct spellings of \"vanilla\".",
+          "Answers": [
+            "バニラ",
+            "ハニラ",
+            "ヴァニラ"
+          ],
+          "AllowMultiple": true,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 5,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        }
+      ]
+    },
+    {
+      "Id": "rhythm_challenge",
+      "Title": "4. Rhythm - Challenge",
+      "Mode": "Normal",
+      "ResultsType": "Detailed",
+      "RevealPerQuestion": true,
+      "Questions": [
+        {
+          "Question": "How many mora are in ウォーター (water)?",
+          "Answers": [
+            "3",
+            "4",
+            "5"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        },
+        {
+          "Question": "How many mora are in ウィンドウ (window)?",
+          "Answers": [
+            "4",
+            "5",
+            "6"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        },
+        {
+          "Question": "Which has fewer mora?",
+          "Answers": [
+            "クエスチョン",
+            "クェスチョン",
+            "Same number"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        },
+        {
+          "Question": "How many mora are in ウェディング (wedding)?",
+          "Answers": [
+            "3",
+            "5",
+            "4"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 4,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        },
+        {
+          "Question": "How is ウェブ (web) split into beats?",
+          "Answers": [
+            "ウ・ェ・ブ",
+            "ウェ・ブ",
+            "ウェブ (one beat)"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        },
+        {
+          "Question": "Select ALL correct spellings of \"whisky\".",
+          "Answers": [
+            "ウィスキー",
+            "ウスキー",
+            "ウイスキー",
+            "ウィスギー"
+          ],
+          "AllowMultiple": true,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 5,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        },
+        {
+          "Question": "How many mora are in クォーター (quarter)?",
+          "Answers": [
+            "4",
+            "3",
+            "5"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        },
+        {
+          "Question": "How many mora are in ウォレット (wallet)?",
+          "Answers": [
+            "3",
+            "4",
+            "5"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 60
+        }
+      ]
+    },
+    {
+      "Id": "final_mix",
+      "Title": "5. Final Mix",
+      "Mode": "Fast",
+      "ResultsType": "Simple",
+      "Questions": [
+        {
+          "Question": "What does ジェラート mean?",
+          "Answers": [
+            "Jelly",
+            "Gelato",
+            "Gelatin"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 30
+        },
+        {
+          "Question": "What does フォント mean?",
+          "Answers": [
+            "Phone",
+            "Font",
+            "Front"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 30
+        },
+        {
+          "Question": "How do you write \"Finland\"?",
+          "Answers": [
+            "ヒンランド",
+            "フェンランド",
+            "フィンランド"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 4,
+          "GradingMode": 0,
+          "DurationSeconds": 30
+        },
+        {
+          "Question": "What does ファッション mean?",
+          "Answers": [
+            "Passion",
+            "Session",
+            "Fashion"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 4,
+          "GradingMode": 0,
+          "DurationSeconds": 30
+        },
+        {
+          "Question": "What does チェーン mean?",
+          "Answers": [
+            "Chain",
+            "Chair",
+            "Chance"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 30
+        },
+        {
+          "Question": "What does ウィルス mean?",
+          "Answers": [
+            "Wheels",
+            "Willow",
+            "Virus"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 4,
+          "GradingMode": 0,
+          "DurationSeconds": 30
+        },
+        {
+          "Question": "How do you write \"shake\"?",
+          "Answers": [
+            "セイク",
+            "シェイク",
+            "スェイク"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 30
+        },
+        {
+          "Question": "How do you write \"software\"?",
+          "Answers": [
+            "ソフトウェア",
+            "ソフトワー",
+            "ソフトベア"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 1,
+          "GradingMode": 0,
+          "DurationSeconds": 30
+        },
+        {
+          "Question": "Select ALL correct spellings of \"Victoria\".",
+          "Answers": [
+            "ヴィクトリア",
+            "ビクトリア",
+            "フィクトリア"
+          ],
+          "AllowMultiple": true,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 3,
+          "GradingMode": 0,
+          "DurationSeconds": 30
+        },
+        {
+          "Question": "What does ウィンク mean?",
+          "Answers": [
+            "Wing",
+            "Wink",
+            "Wind"
+          ],
+          "AllowMultiple": false,
+          "OpenSlotIndex": -1,
+          "CorrectMask": 2,
+          "GradingMode": 0,
+          "DurationSeconds": 30
+        }
+      ]
+    },
+    {
       "Id": "greetings",
       "Title": "Greetings (あいさつ)",
       "Mode": "Normal",
